@@ -35,13 +35,13 @@ export default function RootLayout({
           <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
             <Link
               href="/"
+              aria-label="首页"
               className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-zinc-900"
             >
               <span
                 aria-hidden="true"
                 className="h-7 w-7 rounded-full bg-orange-500 shadow-sm shadow-orange-500/30"
               />
-              博客
             </Link>
 
             <nav className="flex items-center gap-1 text-sm">
