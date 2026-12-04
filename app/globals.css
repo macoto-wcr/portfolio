@@ -37,8 +37,11 @@ body {
   /* 字体栈：浏览器从左往右找，用第一个系统里存在的字体。
      依次覆盖苹果、Windows 的中英文字体，最后兜底任意无衬线字体。 */
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Helvetica Neue", Arial, sans-serif;
+  font-feature-settings: "kern" 1, "liga" 1; /* 开启字距调整与连字 */
+  font-optical-sizing: auto; /* SF Pro 会按字号自动切换 Display / Text */
   -webkit-font-smoothing: antialiased; /* 字体边缘更平滑 */
   text-rendering: optimizeLegibility; /* 优化排版可读性 */
 }

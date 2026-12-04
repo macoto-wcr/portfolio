@@ -31,17 +31,17 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" className="h-full">
       <body className="flex min-h-full flex-col">
-        <header className="sticky top-0 z-40 border-b border-zinc-200/70 bg-[#fafafa]">
+        <header className="sticky top-0 z-40 border-b border-zinc-200/60 bg-[#fbfbfd]/80 backdrop-blur-xl">
           <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
             <Link
               href="/"
-              aria-label="首页"
-              className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-zinc-900"
+              className="flex items-center gap-2.5 text-[17px] font-semibold tracking-[-0.022em] text-[#1d1d1f] transition-opacity duration-200 hover:opacity-60"
             >
               <span
                 aria-hidden="true"
                 className="h-7 w-7 rounded-full bg-orange-500 shadow-sm shadow-orange-500/30"
               />
+              Eric Wu
             </Link>
 
             <nav className="flex items-center gap-1 text-sm">
