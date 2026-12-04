@@ -1,26 +1,161 @@
+/* ============================================================
+   globals.css —— 全站样式表
+   分三块：
+   1) 引入 Tailwind（工具类的来源）
+   2) 全局变量 + 基础样式（html / body / 选中文字）
+   3) markdown 正文排版（.prose-custom）
+   ============================================================ */
+
+/* Tailwind 总开关：注入 CSS 重置、主题变量和所有工具类
+   （flex、p-6、text-zinc-600……）。没有这行，className 里的工具类都不会生效。 */
 @import "tailwindcss";
 
+/* :root 就是 <html> 元素。这里定义全局 CSS 变量（-- 开头），
+   后面用 var(--名字) 取值；一处修改，全站生效。 */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafafa; /* 全站背景色：浅灰白 */
+  --foreground: #18181b; /* 默认文字色：近黑 */
 }
 
+/* Tailwind 4 的语法：把变量登记为"主题色"，
+   从而生成 bg-background、text-foreground 等工具类。
+   inline 表示值直接引用变量，而不是复制一份。 */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* 锚点跳转时平滑滚动，而不是瞬间跳过去 */
+html {
+  scroll-behavior: smooth;
 }
 
+/* 全站默认样式：背景、文字颜色、字体 */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* 字体栈：浏览器从左往右找，用第一个系统里存在的字体。
+     依次覆盖苹果、Windows 的中英文字体，最后兜底任意无衬线字体。 */
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; /* 字体边缘更平滑 */
+  text-rendering: optimizeLegibility; /* 优化排版可读性 */
+}
+
+/* 鼠标选中文字时的高亮：浅紫底 + 深紫字（默认是蓝底白字） */
+::selection {
+  background-color: #c7d2fe;
+  color: #1e1b4b;
+}
+
+/* ============================================================
+   以下全部是 markdown 正文的排版
+   ------------------------------------------------------------
+   正文由 marked 把 markdown 转成 HTML，标签是程序生成的，
+   加不了 className，所以用不了 Tailwind。
+   这里用后代选择器 ".prose-custom 标签" 统一控制样式。
+   （使用位置：app/projects/[slug]/page.tsx 的 <div className="prose-custom">）
+   ============================================================ */
+
+/* 二级标题（markdown 的 ##）
+   rem：相对根字号，1rem = 16px，所以 2.5rem = 40px */
+.prose-custom h2 {
+  margin-top: 2.5rem; /* 上方留白 40px */
+  margin-bottom: 0.75rem; /* 下方留白 12px */
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600; /* 半粗 */
+  letter-spacing: -0.01em; /* 字间距略微收紧 */
+  color: #18181b;
+}
+
+/* 如果 h2 是正文第一个元素，去掉上方留白，避免顶部空一大块 */
+.prose-custom h2:first-child {
+  margin-top: 0;
+}
+
+/* 三级标题（markdown 的 ###），比 h2 小一号 */
+.prose-custom h3 {
+  margin-top: 1.75rem; /* 28px */
+  margin-bottom: 0.5rem; /* 8px */
+  font-size: 1.05rem; /* 约 17px */
+  font-weight: 600;
+  color: #18181b;
+}
+
+/* 段落：行高 1.9 让长文读起来更宽松 */
+.prose-custom p {
+  margin-bottom: 1rem; /* 段间距 16px */
+  font-size: 0.95rem; /* 约 15px */
+  line-height: 1.9;
+  color: #52525b;
+}
+
+/* 无序列表 ul（markdown 的 -）和有序列表 ol（markdown 的 1.）
+   padding-left 给圆点/数字留位置 */
+.prose-custom ul,
+.prose-custom ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.25rem;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  color: #52525b;
+}
+
+/* 无序列表用实心圆点 */
+.prose-custom ul {
+  list-style: disc;
+}
+
+/* 有序列表用数字 */
+.prose-custom ol {
+  list-style: decimal;
+}
+
+/* 每个列表项之间的间距 */
+.prose-custom li {
+  margin-bottom: 0.4rem;
+  padding-left: 0.25rem;
+}
+
+/* 列表前面的圆点/数字本身：浅灰色 */
+.prose-custom li::marker {
+  color: #a1a1aa;
+}
+
+/* **加粗**：字重加粗 + 颜色更深 */
+.prose-custom strong {
+  font-weight: 600;
+  color: #18181b;
+}
+
+/* 正文里的链接：靛蓝色 + 下划线，下划线离文字 3px */
+.prose-custom a {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 行内代码 `code`：浅灰底、圆角、等宽字体、字号略小 */
+.prose-custom code {
+  border-radius: 0.3rem;
+  background: #f4f4f5;
+  padding: 0.15rem 0.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.875em; /* 相对周围文字缩小 12.5% */
+  color: #3f3f46;
+}
+
+/* 引用块 > 文字：左边一条浅紫竖线 */
+.prose-custom blockquote {
+  margin-bottom: 1.25rem;
+  border-left: 3px solid #c7d2fe;
+  padding-left: 1rem;
+  color: #71717a;
+}
+
+/* 分割线 --- */
+.prose-custom hr {
+  margin: 2rem 0; /* 上下各 32px */
+  border-color: #e4e4e7;
 }

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="电影收藏">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.6" stop-color="#431407"/>
+      <stop offset="1" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#9f1239"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="p4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="p5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="p6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#7e22ce"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1100" cy="60" r="240" fill="#f59e0b" opacity="0.08"/>
+  <circle cx="60" cy="740" r="260" fill="#f97316" opacity="0.06"/>
+
+  <g transform="translate(160 120)">
+    <rect width="880" height="490" rx="20" fill="#111827"/>
+    <path d="M0 20a20 20 0 0 1 20-20h840a20 20 0 0 1 20 20v44H0z" fill="#1f2937"/>
+    <circle cx="28" cy="32" r="6" fill="#f87171"/>
+    <circle cx="50" cy="32" r="6" fill="#fbbf24"/>
+    <circle cx="72" cy="32" r="6" fill="#34d399"/>
+    <text x="100" y="38" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#9ca3af">movie-collection</text>
+
+    <rect x="240" y="92" width="220" height="16" rx="8" fill="#f3f4f6"/>
+    <rect x="240" y="120" width="140" height="10" rx="5" fill="#4b5563"/>
+
+    <g>
+      <rect x="240" y="156" width="130" height="150" rx="12" fill="url(#p1)"/>
+      <rect x="390" y="156" width="130" height="150" rx="12" fill="url(#p2)"/>
+      <rect x="540" y="156" width="130" height="150" rx="12" fill="url(#p3)"/>
+      <rect x="690" y="156" width="130" height="150" rx="12" fill="url(#p4)"/>
+
+      <rect x="240" y="322" width="130" height="150" rx="12" fill="url(#p5)"/>
+      <rect x="390" y="322" width="130" height="150" rx="12" fill="url(#p6)"/>
+      <rect x="540" y="322" width="130" height="150" rx="12" fill="url(#p1)" opacity="0.75"/>
+      <rect x="690" y="322" width="130" height="150" rx="12" fill="url(#p3)" opacity="0.6"/>
+    </g>
+
+    <g fill="#ffffff" opacity="0.85" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11">
+      <text x="254" y="288">星际穿越</text>
+      <text x="404" y="288">爱乐之城</text>
+      <text x="554" y="288">沙丘</text>
+      <text x="704" y="288">银翼杀手</text>
+      <text x="254" y="454">海上钢琴师</text>
+      <text x="404" y="454">千与千寻</text>
+    </g>
+
+    <g transform="translate(760 300)">
+      <circle cx="0" cy="0" r="22" fill="#ef4444"/>
+      <path d="M0 7c-8-6-13-10-13-15a6.5 6.5 0 0 1 13-2 6.5 6.5 0 0 1 13 2c0 5-5 9-13 15z" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <text x="160" y="690" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#ffffff">电影收藏</text>
+  <text x="160" y="722" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="18" fill="#fdba74">React 19 · localStorage · 响应式</text>
+</svg>
