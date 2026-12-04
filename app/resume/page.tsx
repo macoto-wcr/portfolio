@@ -17,20 +17,21 @@ const skillGroups = [
   {
     label: "前端基础",
     value:
-      "HTML5 / CSS3（Flex、Grid、响应式布局），JavaScript（ES6+、异步、DOM 事件）",
+      "HTML5 / CSS3（Flex、Grid、响应式）、JavaScript（ES6+、异步）、TypeScript 基础",
   },
   {
-    label: "React",
+    label: "React / Next.js",
     value:
-      "函数组件与常用 Hooks（useState / useEffect），受控表单、组件通信、React Router 路由与守卫",
+      "函数组件与常用 Hooks、受控表单、React Router 路由与守卫；了解 App Router、服务端组件、动态路由与 Metadata SEO",
   },
   {
     label: "工程化",
-    value: "Vite 构建与 npm 依赖管理，Git / GitHub，Chrome DevTools 定位问题",
+    value: "Vite / Next.js 构建、npm、Git / GitHub、Chrome DevTools 定位问题",
   },
   {
     label: "其他",
-    value: "了解 HTTP 基础与 localStorage，能阅读英文文档并独立解决问题",
+    value:
+      "HTTP 基础、localStorage 与 Markdown 内容驱动；能阅读英文文档并独立解决问题",
   },
 ];
 
