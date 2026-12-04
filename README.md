@@ -2,7 +2,7 @@
 
 > 长江大学 · 计算机科学与技术 · React / Next.js 方向
 
-**在线预览：** https://portfolio-phi-ashy-ldqvfr445w.vercel.app/
+**在线预览：** https://portfolio-wcr3.vercel.app/
 
 用 Next.js App Router 搭建的个人作品集，包含首页、项目列表、项目详情、简历和 404 页面。项目内容由 markdown 文件驱动，新增项目只需要添加一个 `.md` 文件，无需改动路由代码。
 
