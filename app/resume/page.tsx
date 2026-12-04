@@ -76,7 +76,7 @@ export default function ResumePage() {
         {/* 头部 */}
       <div className="flex flex-col gap-6 border-b border-zinc-200 pb-10 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-sm font-medium text-indigo-600">RESUME</p>
+          <p className="text-sm font-medium text-orange-500">RESUME</p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-zinc-900">
             吴诚睿
           </h1>
