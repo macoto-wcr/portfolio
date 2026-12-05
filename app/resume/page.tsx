@@ -60,7 +60,7 @@ const projectItems = [
     stack: "Next.js 16 · React 19 · TypeScript · Tailwind CSS · Markdown",
     bullets: [
       "深蓝双栏布局：左侧 sticky 个人信息与导航，右侧 About 与文章列表，移动端自动堆叠",
-      "文章列表加入鼠标跟随光晕，Markdown 驱动内容，静态生成全部文章页",
+      "Markdown 驱动内容，静态生成全部文章页，移动端双栏自动堆叠",
     ],
   },
 ];
