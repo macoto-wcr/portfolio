@@ -8,7 +8,7 @@ import { getAllProjects } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "项目",
-  description: "吴诚睿的前端项目：后台管理系统、电影收藏、Next.js 学习笔记站。",
+  description: "吴诚睿的前端项目：后台管理系统、电影收藏、个人博客。",
 };
 
 export default async function ProjectsPage() {

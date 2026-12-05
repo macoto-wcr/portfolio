@@ -18,9 +18,9 @@
 
 ## 项目展示
 
-| 后台管理系统 | 电影收藏 | Next.js 学习笔记站 |
+| 后台管理系统 | 电影收藏 | 个人博客 |
 | --- | --- | --- |
-| <img src="public/covers/admin-login.webp" width="220" /> | <img src="public/covers/movie-home.webp" width="220" /> | <img src="public/covers/nextjs-notes.webp" width="220" /> |
+| <img src="public/covers/admin-login.webp" width="220" /> | <img src="public/covers/movie-home.webp" width="220" /> | <img src="public/covers/personal-blog.webp" width="220" /> |
 | [在线预览](https://admin-dashboard-react-rust.vercel.app/) · [源码](https://github.com/macoto-wcr/admin-dashboard-react) | [在线预览](https://movie-collection-vite.vercel.app/) · [源码](https://github.com/macoto-wcr/movie-collection-vite) | [在线预览](https://nextjs-learning-wcr3.vercel.app/) · [源码](https://github.com/macoto-wcr/nextjs-learning) |
 
 ## 技术栈

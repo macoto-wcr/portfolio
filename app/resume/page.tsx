@@ -55,12 +55,12 @@ const projectItems = [
     ],
   },
   {
-    title: "Next.js 学习笔记站",
-    slug: "nextjs-notes",
-    stack: "Next.js 16 · React 19 · App Router · marked",
+    title: "个人博客",
+    slug: "personal-blog",
+    stack: "Next.js 16 · React 19 · TypeScript · Tailwind CSS · Markdown",
     bullets: [
-      "使用 App Router 组织多页面站点，文章内容由 markdown 文件驱动",
-      "generateStaticParams 构建时生成静态页，每页输出独立 SEO 信息",
+      "深蓝双栏布局：左侧 sticky 个人信息与导航，右侧 About 与文章列表，移动端自动堆叠",
+      "文章列表加入鼠标跟随光晕，Markdown 驱动内容，静态生成全部文章页",
     ],
   },
 ];
